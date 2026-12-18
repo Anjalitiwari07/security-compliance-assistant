@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+# my own notes, not part of the project
+docs/
+project-direction-research.md
